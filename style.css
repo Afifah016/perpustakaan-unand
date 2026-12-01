@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+header {
+    background-color: #183b66;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: #24558a;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover{
+	color: #ffd700;
+	text-decoration: underline;
+}
+
+section {
+    background-color: white;
+    width: 80%;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+section h2 {
+    color: #183b66;
+}
+
+section p, section li {
+    line-height: 1.8;
+}
+
+footer {
+    background-color: #183b66;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 5px;
+}
+#beranda img {
+    width: 80%;
+    max-width: 700px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px auto;
+    display: block;
+}
+section ul {
+    text-align: left;
+    line-height: 2;
+    padding-left: 40px;
+}
+
+section a {
+    color: #24558a;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover {
+    color: #b56b98;
+    text-decoration: underline;
+}
+
+section {
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: translateY(-3px);
+}
+input {
+    padding: 12px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #24558a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover{
+	background-color: #b56b98;
+}
